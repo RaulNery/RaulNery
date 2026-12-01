@@ -1,16 +1,32 @@
-## Hi there 👋
+# Raul Nery Pinheiro
 
-<!--
-**RaulNery/RaulNery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Back-End no SENAI CIMATEC** · Java · Spring Boot · PostgreSQL · IA Generativa (LLMs e RAG)
 
-Here are some ideas to get you started:
+Trabalho no back-end de projetos de P&D com Java e Spring Boot, entre eles uma plataforma de IA generativa com LLMs e RAG e uma plataforma de machine learning. Também curso Engenharia de Software na UCSAL e sou coautor de dois artigos científicos pelo programa PRH 27–ANP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+
+## No que eu trabalho
+
+- Back-end de aplicações com IA generativa: integração de LLMs, RAG e busca vetorial
+- APIs REST com Java e Spring Boot, com persistência em Spring Data JPA e PostgreSQL
+- Qualidade de código: testes automatizados com JUnit 5 e Mockito, e correção de vulnerabilidades
+
+## Projetos
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [study-assistant-rag](https://github.com/RaulNery/study-assistant-rag) | Assistente de estudos que responde perguntas sobre seus PDFs, 100% local, mostrando de onde tirou cada resposta *(em construção)* | Java, Spring AI, Ollama, pgvector |
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/raul-nery-pinheiro-b922062a0)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raulnppinheiro@gmail.com)
