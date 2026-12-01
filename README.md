@@ -1,10 +1,12 @@
+<img align="right" width="110" src="./tchau.svg" alt="Robô mascote acenando">
+
 # Raul Nery Pinheiro
 
-**Back-End Developer at SENAI CIMATEC** · Java · Spring Boot · PostgreSQL · Generative AI (LLMs and RAG)
+**Desenvolvedor Back-End no SENAI CIMATEC** · Java · Spring Boot · PostgreSQL · IA Generativa (LLMs e RAG)
 
-I work on the back end of R&D projects with Java and Spring Boot, including a generative AI platform with LLMs and RAG and a machine learning platform. I'm also studying Software Engineering at UCSAL and I'm a co-author of two scientific papers through the PRH 27–ANP program.
+Trabalho no back-end de projetos de P&D com Java e Spring Boot, incluindo uma plataforma de IA generativa com LLMs e RAG e uma plataforma de machine learning. Também curso Engenharia de Software na UCSAL e sou coautor de dois artigos científicos pelo programa PRH 27–ANP.
 
-## Technologies
+## Tecnologias
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -14,19 +16,19 @@ I work on the back end of R&D projects with Java and Spring Boot, including a ge
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
-## What I work on
+## No que eu trabalho
 
-- Back end for generative AI applications: LLM integration, RAG and vector search
-- REST APIs with Java and Spring Boot, with persistence in Spring Data JPA and PostgreSQL
-- Code quality: automated tests with JUnit 5 and Mockito, and vulnerability remediation
+- Back-end para aplicações de IA generativa: integração com LLMs, RAG e busca vetorial
+- APIs REST com Java e Spring Boot, com persistência em Spring Data JPA e PostgreSQL
+- Qualidade de código: testes automatizados com JUnit 5 e Mockito e correção de vulnerabilidades
 
-## Projects
+## Projetos
 
-| Project | What it does | Technologies |
+| Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [study-assistant-rag](https://github.com/RaulNery/study-assistant-rag) | Study assistant that answers questions about your PDFs, 100% local, showing where each answer came from  | Java, Spring AI, Ollama, pgvector |
+| [study-assistant-rag](https://github.com/RaulNery/study-assistant-rag) | Assistente de estudos que responde perguntas sobre os seus PDFs, 100% local, mostrando de onde veio cada resposta | Java, Spring AI, Ollama, pgvector |
 
-## Contact
+## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/raul-nery-pinheiro-b922062a0)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raulnppinheiro@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raulnppinheiro@gmail.com)
