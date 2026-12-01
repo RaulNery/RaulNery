@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 170" width="160" height="170" role="img" aria-label="Robô mascote acenando">
+  <title>Robô mascote acenando</title>
+
+  <!-- sombra -->
+  <ellipse cx="80" cy="162" rx="36" ry="5" fill="#8A95A1" opacity="0.35"/>
+
+  <!-- antena -->
+  <line x1="80" y1="24" x2="80" y2="40" stroke="#12161B" stroke-width="8" stroke-linecap="round"/>
+  <line x1="80" y1="24" x2="80" y2="40" stroke="#F3F5F7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="80" cy="19" r="6.5" fill="#22D3EE" stroke="#12161B" stroke-width="3">
+    <animate attributeName="fill" values="#22D3EE;#A5F3FC;#22D3EE" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- braço esquerdo (parado) -->
+  <path d="M52 116 Q37 126 38 140" fill="none" stroke="#12161B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M52 116 Q37 126 38 140" fill="none" stroke="#F3F5F7" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="38" cy="142" r="6.5" fill="#F3F5F7" stroke="#12161B" stroke-width="3"/>
+
+  <!-- braço direito (acenando) -->
+  <g>
+    <path d="M108 116 Q126 104 127 87" fill="none" stroke="#12161B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M108 116 Q126 104 127 87" fill="none" stroke="#F3F5F7" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="127" cy="80" r="8" fill="#F3F5F7" stroke="#12161B" stroke-width="3"/>
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 110 116; 18 110 116; 0 110 116; 18 110 116; 0 110 116; 0 110 116"
+      keyTimes="0;0.15;0.3;0.45;0.6;1" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- pernas -->
+  <rect x="62" y="146" width="12" height="12" rx="3" fill="#F3F5F7" stroke="#12161B" stroke-width="3"/>
+  <rect x="86" y="146" width="12" height="12" rx="3" fill="#F3F5F7" stroke="#12161B" stroke-width="3"/>
+
+  <!-- pescoço -->
+  <rect x="72" y="93" width="16" height="12" rx="2" fill="#F3F5F7" stroke="#12161B" stroke-width="3"/>
+
+  <!-- corpo -->
+  <rect x="50" y="103" width="60" height="46" rx="15" fill="#F3F5F7" stroke="#12161B" stroke-width="4"/>
+  <rect x="64" y="116" width="32" height="18" rx="6" fill="#12161B"/>
+  <circle cx="73" cy="125" r="3" fill="#22D3EE"/>
+  <circle cx="87" cy="125" r="3" fill="#22C55E"/>
+
+  <!-- cabeça -->
+  <rect x="42" y="38" width="76" height="58" rx="17" fill="#F3F5F7" stroke="#12161B" stroke-width="4"/>
+  <rect x="53" y="49" width="54" height="37" rx="10" fill="#12161B"/>
+
+  <!-- olhos (piscam) -->
+  <ellipse cx="69" cy="64" rx="5" ry="5" fill="#22D3EE">
+    <animate attributeName="ry" values="5;5;0.6;5;5" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="91" cy="64" rx="5" ry="5" fill="#22D3EE">
+    <animate attributeName="ry" values="5;5;0.6;5;5" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- sorriso -->
+  <path d="M71 74 Q80 81 89 74" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+</svg>
