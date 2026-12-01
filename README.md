@@ -1,6 +1,6 @@
-<img align="right" width="110" src="./tchau.svg" alt="Robô mascote acenando">
-
 # Raul Nery Pinheiro
+
+<img align="right" width="100" src="./tchau.svg" alt="Robô mascote acenando">
 
 **Desenvolvedor Back-End no SENAI CIMATEC** · Java · Spring Boot · PostgreSQL · IA Generativa (LLMs e RAG)
 
