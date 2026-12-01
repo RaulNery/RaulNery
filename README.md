@@ -24,7 +24,7 @@ I work on the back end of R&D projects with Java and Spring Boot, including a ge
 
 | Project | What it does | Technologies |
 |---|---|---|
-| [study-assistant-rag](https://github.com/RaulNery/study-assistant-rag) | Study assistant that answers questions about your PDFs, 100% local, showing where each answer came from *(in progress)* | Java, Spring AI, Ollama, pgvector |
+| [study-assistant-rag](https://github.com/RaulNery/study-assistant-rag) | Study assistant that answers questions about your PDFs, 100% local, showing where each answer came from  | Java, Spring AI, Ollama, pgvector |
 
 ## Contact
 
